@@ -31,7 +31,7 @@ Pythonで制作した、入力文字列の長さと文字種類から簡易的�
 ## 4. ファイル構成
 
 ```text
-D06-password-checker/
+D06-Password-Checker/
 ├── D06_Final.py
 ├── D06_Password_checker.py
 └── D06_README.md
