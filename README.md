@@ -40,6 +40,7 @@
 | D03 | [読書記録CLI](season1/D03-reading-log-cli/) | 2026-11-18 | 公開済み |
 | D04 | [クイズ生成・採点アプリ](season1/D04-quiz-generate/) | 2026-11-21 | 公開済み |
 | D05 | [CSV成績分析ツール](season1/D05-csv-analyzer/) | 2026-11-26 | 公開済み |
+| D06 | [パスワード強度チェッカー](season1/D06-Password-Checker/) | 2026-11-29 | 公開済み |
 
 今後、制作の進捗に応じて一覧を更新します。
 
