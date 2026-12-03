@@ -1,0 +1,30 @@
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 1.8rem;
+}
+
+#time-display {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.control-button {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.control-btn {
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    padding: 12px 20px;
+    cursor: pointer;
+    background: #e0e0e0;
+}
+
+.time-up {
+    color: #ff0000;
+    font-weight: bold;
+}
