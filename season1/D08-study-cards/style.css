@@ -1,0 +1,80 @@
+body {
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card-container {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#card-number {
+    font-size: 20px;
+    color: #666;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#question {
+    font-size: 25px;
+    font-weight: bold;
+    color: #333;
+    height: 150px;
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    overflow-y: auto;
+}
+
+#question.answer {
+    color: #ae3131;
+    background-color: #fff5f5;
+    border-radius: 8px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    flex: 1;
+}
+
+#answer-btn {
+    background-color: #3182ce;
+    color: white;
+}
+
+#answer-btn:hover {
+    background-color: #2b6cb0;
+}
+
+#next-btn {
+    background-color: #38a169;
+    color: white;
+}
+
+#next-btn:hover {
+    background-color: #2f855a;
+}
