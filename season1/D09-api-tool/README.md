@@ -59,12 +59,12 @@ APIキーは不要です。
 ## 5. ファイル構成
 
 ```text
-D09-public-api/
-├── D09_API.py
+D09-api-tool/
+├── D09_API_Tool.py
 └── README.md
 ```
 
-- `D09_API.py`：API通信・JSON解析・結果表示
+- `D09_API_Tool.py`：API通信・JSON解析・結果表示
 - `README.md`：仕様・使い方・制作記録
 
 ## 6. 実行方法
@@ -72,7 +72,7 @@ D09-public-api/
 ターミナルでファイルを保存したフォルダを開き、次のコマンドを実行します。
 
 ```bash
-python D09_API.py
+python D09_API_Tool.py
 ```
 
 ### 実行例
